@@ -14,7 +14,7 @@ futures-util = "0.3.7"
 log = "0.4"
 rand = "0.9"
 rand_v7 = { package = "rand", version = "0.7" }
-rand_v8 = { package = "rand", version = "0.8" }
+rand_v8 = { package = "rand", version = "0.8.6" }
 uuid = "1.0"
 
 libsignal-protocol-current = { path = "..", package = "libsignal-protocol" }
